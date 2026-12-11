@@ -1,0 +1,1 @@
+DaCapyMic 1.4.11 - experimenteller Windows x64 Installer. Setup.cmd starten. Internet und winget erforderlich. Python wird nach Kompatibilitaet ausgewaehlt. VB-CABLE wird von der Herstellerseite geladen und das offizielle Treibersetup mit UAC gestartet. Windows-Test ausstehend.
